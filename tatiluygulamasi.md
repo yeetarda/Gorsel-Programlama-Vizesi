@@ -1,28 +1,47 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Net.Http;
-using System.Text.Json;
-using System.Threading.Tasks;
 
-namespace tatiluygulama
-{
-    public class Tatil
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    using System;
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Net.Http;
+    using System.Text.Json;
+    using System.Threading.Tasks;
+
+    namespace tatiluygulama
     {
-        // APIden gelen bilgilerin aktarıldığı kısım
-        public string date { get; set; }
-        public string localName { get; set; }
-        public string name { get; set; }
-        public string countryCode { get; set; }
-        public bool @fixed { get; set; }
-        public bool global { get; set; }
-
-        // ekrana yazdırmak için kısaltılmış kod
-        public override string ToString()
+        public class Tatil
         {
+            // APIden gelen bilgilerin aktarıldığı kısım
+            public string date { get; set; }
+            public string localName { get; set; }
+            public string name { get; set; }
+            public string countryCode { get; set; }
+            public bool @fixed { get; set; }
+            public bool global { get; set; }
+
+            // ekrana yazdırmak için kısaltılmış kod
+            public override string ToString()
+            {
             return $"[{date}] {localName} ({name})";
+            }
         }
-    }
 
     class Program
     {
